@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="14" fill="#0a0a0c" />
+  <mask id="s">
+    <rect x="27" y="15.5" width="74" height="97.5" rx="2.5" fill="white" />
+    <rect x="64" y="34.5" width="19" height="19.5" fill="black" />
+    <rect x="82.5" y="52" width="18.5" height="3" fill="black" />
+    <rect x="45.5" y="75" width="19" height="19.5" fill="black" />
+    <rect x="27" y="72.5" width="18.5" height="3" fill="black" />
+  </mask>
+  <rect x="27" y="15.5" width="74" height="97.5" rx="2.5" fill="#22d3ee" mask="url(#s)" />
+</svg>
